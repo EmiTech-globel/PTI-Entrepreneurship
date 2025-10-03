@@ -17,7 +17,7 @@
     --body-color: #1E4620; 
     --body-color-alt: hsl(34, 50%, 90%);
     --container-color: hsl(0, 0%, 100%); 
-    --box-shadow-color: hsla(210, 50%, 20%, 0.2);
+    --box-shadow-color: hsl(210, 50%, 20%);
 
     /*=========== Font and Typography ===========*/
     --body-font: "Montserrat", sans-serif;
@@ -286,7 +286,7 @@
 }
 
 .button:hover{
-  box-shadow: 0 8px 24px hsl(210, 76%, 56%);
+  box-shadow: 0 8px 24px hsl(145, 76%, 56%);
 }
 
   /*======== COURSES ========*/
@@ -497,15 +497,15 @@
   /*========== SCROLL BAR ==========*/
 ::-webkit-scrollbar{
   width: .6rem;
-  background-color: hsl(204, 33%, 95%);
+  background-color: hsl(138, 42%, 91%);
 }
 
 ::-webkit-scrollbar-thumb{
-  background-color: hsl(204, 33%, 85%);
+  background-color: hsl(136, 66%, 78%);
 }
 
 ::-webkit-scrollbar-thumb:hover{
-  background-color: hsl(204, 33%, 75%);
+  background-color: hsl(136, 66%, 70%);
 }
 
   /*========== SCROLL UP ==========*/
@@ -568,12 +568,12 @@
       justify-self: center;
     }
 
-    .course__container{
+    /* .course__container{
       padding-block: 4rem 3rem;
-    }
+    } */
 
     .course__card{
-      padding: 3rem  .75rem 3rem;
+      padding: 3rem .75rem 3rem;
     }
 
     .course__img{
@@ -584,17 +584,13 @@
 
   @media screen and (min-width: 768px) {
     .course__container{
-      grid-template-columns: repeat(2, 300px);
+      grid-template-columns: repeat(2, 480px);
       justify-content: center;
-    }
-
-    .course__card{
-      padding: 6rem .75rem 3rem;
     }
 
     .course__img{
       top: -2rem;
-      width: 130px;
+      width: 550px;
     }
 
     .about__container{
